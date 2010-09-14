@@ -1,1 +1,3 @@
 Welcome to the Filemanager wiki!
+
+Want to contribute ? Why don't you work on the Python connector?
