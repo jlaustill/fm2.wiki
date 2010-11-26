@@ -1,17 +1,26 @@
+#Authors
+* Jason Huck
+* Riaan Los 
+* Simon Georget (maintainer)
+* Dick Toussaint (JSP connector maintainer)
+
+
 #Translation
 
 * Catalan : [[https://github.com/dobleD]]
 * Czech : hoB [[rihapa01@gmail.com]]
 * Danish : http://www.marci.dk/
-* Dutch : Riaan Los
+* Dutch : Riaan Los and [[http://forum.filemanager.corefive.com/#User/kriddy]]
 * English : Jason Huck
 * German : ?
 * Finnish : Teemu Rasi
 * French  : Simon Georget
-* Italian : ?
+* Italian : Giuseppe Masi
 * Polish : ?
 * Spanish : [[https://github.com/dobleD]]
 
+#Miscellaneous
+TinyMCE integration : [[https://github.com/claudep]]
 
 *if you think your name should be there, contact us!*
 
