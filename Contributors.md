@@ -1,6 +1,8 @@
 #Translation
 
 * Catalan : [[https://github.com/dobleD]]
+* Czech : hoB [[rihapa01@gmail.com]]
+* Danish : http://www.marci.dk/
 * Dutch : Riaan Los
 * English : Jason Huck
 * German : ?
