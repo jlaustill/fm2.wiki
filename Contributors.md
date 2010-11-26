@@ -3,8 +3,11 @@
 * Catalan : [[https://github.com/dobleD]]
 * Dutch : Riaan Los
 * English : Jason Huck
+* German : ?
 * Finnish : Teemu Rasi
 * French  : Simon Georget
+* Italian : ?
+* Polish : ?
 * Spanish : [[https://github.com/dobleD]]
 
 
