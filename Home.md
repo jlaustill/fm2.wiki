@@ -8,6 +8,8 @@ Want to contribute ? Why don't you work on the Python connector?**
 
 
 # HowTo
+[[I get "language file not found" error. How to fix it?]]
+
 [[How to use the Filemanager from a simple textfield ?]]
 
 [[How to allow users to have their own folder ?]]
