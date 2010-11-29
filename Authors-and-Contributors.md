@@ -12,6 +12,7 @@
 * Danish : http://www.marci.dk/
 * Dutch : Riaan Los and [[http://forum.filemanager.corefive.com/#User/kriddy]]
 * English : Jason Huck
+* Hungarian : Gergely Zayzon
 * German : ?
 * Finnish : Teemu Rasi
 * French  : Simon Georget
