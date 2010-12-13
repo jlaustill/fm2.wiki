@@ -3,6 +3,7 @@
 * Riaan Los 
 * Simon Georget (maintainer)
 * Dick Toussaint (JSP connector maintainer)
+* James Gibson (Coldfusion connector maintainer)
 
 
 #Translation
