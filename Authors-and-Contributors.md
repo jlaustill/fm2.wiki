@@ -21,6 +21,7 @@
 * Italian : Giuseppe Masi
 * Polish : ?
 * Spanish : [[https://github.com/dobleD]]
+* Vietnamese : [[http://forum.filemanager.corefive.com/topic/filemanager-localized-version#18308000000256149]]
 
 #Miscellaneous
 TinyMCE integration : [[https://github.com/claudep]]
