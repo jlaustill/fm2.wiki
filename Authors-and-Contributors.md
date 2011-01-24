@@ -1,10 +1,11 @@
 #Authors
-* Jason Huck
-* Riaan Los 
-* Simon Georget (maintainer)
+* Jason Huck (started the project - Lasso)
+* Riaan Los (PHP connector first release)
+* Simon Georget (main maintainer - PHP connector)
 * Dick Toussaint (JSP connector maintainer)
 * James Gibson (Coldfusion connector maintainer)
 * Claude Paroz (maintainer)
+* Matheus Fraguas (ASP connector)
 
 
 #Translation
@@ -20,6 +21,7 @@
 * French  : Simon Georget
 * Italian : Giuseppe Masi
 * Polish : ?
+* Portuguese : Matheus Fraguas [[webmaster@seven.com.br]]
 * Spanish : [[https://github.com/dobleD]]
 * Vietnamese : [[http://forum.filemanager.corefive.com/topic/filemanager-localized-version#18308000000256149]]
 
