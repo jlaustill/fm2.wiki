@@ -22,6 +22,7 @@
 * Italian : Giuseppe Masi
 * Polish : ?
 * Portuguese : Matheus Fraguas [[webmaster@seven.com.br]]
+* Russian : [[http://forum.filemanager.corefive.com/#User/constantine_z]]
 * Spanish : [[https://github.com/dobleD]]
 * Vietnamese : [[http://forum.filemanager.corefive.com/topic/filemanager-localized-version#18308000000256149]]
 
