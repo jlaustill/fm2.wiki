@@ -15,14 +15,14 @@
 * Danish : http://www.marci.dk/
 * Dutch : Riaan Los and [[http://forum.filemanager.corefive.com/#User/kriddy]]
 * English : Jason Huck
-* Hungarian : Gergely Zayzon
-* German : ?
 * Finnish : Teemu Rasi
 * French  : Simon Georget
+* German : ?
+* Hungarian : Gergely Zayzon
 * Italian : Giuseppe Masi
 * Polish : ?
 * Portuguese : Matheus Fraguas [[webmaster@seven.com.br]]
-* Russian : [[http://forum.filemanager.corefive.com/#User/constantine_z]]
+* Russian : Constantine Zykov [[http://forum.filemanager.corefive.com/#User/constantine_z]]
 * Spanish : [[https://github.com/dobleD]]
 * Vietnamese : [[http://forum.filemanager.corefive.com/topic/filemanager-localized-version#18308000000256149]]
 
