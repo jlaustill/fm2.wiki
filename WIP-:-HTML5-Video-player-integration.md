@@ -1,6 +1,6 @@
 ##  A great video player
 
-[[http://videojs.com/]]
+[[http://videojs.com/]] including a jQuery connector [[http://videojs.com/jquery/]]
 
 ## Common video files list
 
