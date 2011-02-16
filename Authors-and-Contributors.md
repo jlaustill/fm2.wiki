@@ -24,6 +24,7 @@
 * Portuguese : Matheus Fraguas [[webmaster@seven.com.br]]
 * Russian : Constantine Zykov [[http://forum.filemanager.corefive.com/#User/constantine_z]]
 * Spanish : [[https://github.com/dobleD]]
+* Swedish : Göran Ehrsson, [[https://github.com/goeh]]
 * Vietnamese : [[http://forum.filemanager.corefive.com/topic/filemanager-localized-version#18308000000256149]]
 
 #Miscellaneous
