@@ -6,11 +6,13 @@
 * James Gibson (Coldfusion connector maintainer)
 * Claude Paroz (maintainer)
 * Matheus Fraguas (ASP connector)
+* Stefano Gualdi (jQuery 1.5 core update)
 
 
 #Translation
 
 * Catalan : [[https://github.com/dobleD]]
+* Chinese : Yang Li
 * Czech : hoB [[rihapa01@gmail.com]]
 * Danish : http://www.marci.dk/
 * Dutch : Riaan Los and [[http://forum.filemanager.corefive.com/#User/kriddy]]
