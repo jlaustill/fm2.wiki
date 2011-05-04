@@ -22,6 +22,7 @@
 * German : ?
 * Hungarian : Gergely Zayzon
 * Italian : Giuseppe Masi
+* Japanese : Andrea Belvedere [[https://github.com/hayate]]
 * Polish : ?
 * Portuguese : Matheus Fraguas [[webmaster@seven.com.br]]
 * Russian : Constantine Zykov [[http://forum.filemanager.corefive.com/#User/constantine_z]]
