@@ -1,6 +1,6 @@
 Simply, by **passing it as parameter into the url** :
 
-http://mydomain.tld/filemanager/index.html?openfolder=my/sub/folder/
+http://mydomain.tld/filemanager/index.html?expandedFolder=my/sub/folder/
 
 The given path should take the value from fileRoot folder value.
 
