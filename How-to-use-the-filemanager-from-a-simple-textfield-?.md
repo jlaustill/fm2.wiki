@@ -2,7 +2,7 @@
 
 
 ## Simply include the following javascript code into HEAD tag
-
+```javascript
      <script type="text/javascript">
       // File Picker modification for FCK Editor v2.0 - www.fckeditor.net
      // by: Pete Forde <pete@unspace.ca> @ Unspace Interactive
@@ -35,13 +35,13 @@
           oWindow = null;
      }
      </script>
-
+```
 
 ## And the HTML part :
-
+```html
     <button type="button" onclick="BrowseServer('id_of_the_target_input');">Pick Image</button>
     <input type="text" id="id_of_the_target_input"/>
-
+```
 That's folk!
 
 (thank you [Dobled](https://github.com/DobleD), for sharing your tip!)
