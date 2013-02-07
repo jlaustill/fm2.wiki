@@ -1,10 +1,5 @@
-Welcome to the Filemanager wiki!
+# Welcome to the Filemanager wiki!
 
-# Work in progress - help needed
-
-*"FILE_ALREADY_EXISTS": "The file '%s' already exists."*  to translate into languages files, please.
-**
-Want to contribute ? Why don't you work on the Python connector?**
 
 
 # HowTo
