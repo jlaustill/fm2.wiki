@@ -1,7 +1,9 @@
 The Filemanager uses now a JSON file for sharing configuration between the client-side (javascript part) 
  and the server-side (connector part).
 
-The default configuration file is visible below : 
+The Filemanager is highly customizable by changing vars values into config files.
+
+The default configuration file is visible from code source repository : https://github.com/simogeo/Filemanager/blob/master/scripts/filemanager.config.js.default
 
 
 ## The _options_ section
@@ -30,14 +32,14 @@ The default configuration file is visible below :
 
 `plugins`. Plugins to init. Implementation not completed yet.
 
-## _security_ section
+## The _security_ section
 
 `uploadPolicy`. Default value _"DISALLOW_ALL"_. takes value "ALLOW_ALL" / "DISALLOW_ALL". If is set to "DISALLOW_ALL", only files with extensions contained in _uploadRestrictions_ array will be allowed. If is set to "ALLOW_ALL", all files will be accepted for upload except for files with extensions contained in _uploadRestrictions_.
 
 `uploadRestrictions`. Fix restrictions on upload checking extension files. 
 
 
-## _upload_ section
+## The _upload_ section
 
 `overwrite` Default value _false_. If set to _true_, files will be overwritten on uploads if they have same names. If set to _false_, an index will be added.
 
@@ -46,7 +48,7 @@ The default configuration file is visible below :
 `fileSizeLimit` Default value _16_.  File size limit for HTML5 file size check. In MB.
 
 
-## _exclude_ section
+## The _exclude_ section
 
 `unallowed_files` Array of files excluded from listing.
 
@@ -56,11 +58,11 @@ The default configuration file is visible below :
 
 `unallowed_folders` Folders excluded from listing, using REGEX.
 
-## _images_ section
+## The _images_ section
 
 `imagesExt` Array of accepted images extensions.
 
-## _videos_ section
+## The _videos_ section
 
 `showVideoPlayer` Default value _true_. Show browser video player?
 
@@ -70,19 +72,19 @@ The default configuration file is visible below :
 
 `videosPlayerHeight` Default value _222_. Videos player height in pixels
 
-## _audios_ section
+## The _audios_ section
 
 `showAudioPlayer` Default value _true_. Show browser audio player?
 
 `audiosExt` Array of audios extensions to embed in player.
 
-## _extras_ section
+## The _extras_ section
 
 `extra_js` Default empty array. Array of javascript files to load. For example use this to load tiny_mce_popup.js
 
 `extra_js_async` Default value _true_. Specify if request is asynchronous or not (takes value _true_ or _false_).
 
-## _icons_ section
+## The _icons_ section
 
 `path` Default value _"images/fileicons/"_. Path to icons folder.
 
