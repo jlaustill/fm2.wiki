@@ -56,89 +56,36 @@ The default configuration file is visible below :
 
 `unallowed_folders` Folders excluded from listing, using REGEX.
 
-```javascript
-{
-    "options": {
-        "culture": "en",
-        "lang": "php",
-        "defaultViewMode": "grid",
-        "autoload": true,
-        "showFullPath": false,
-        "browseOnly": false,
-        "showConfirmation": true,
-        "showThumbs": true,
-        "dateFormat": "d M Y H:i",
-        "fileRoot": false,
-        "relPath": false,
-        "plugins": []
-    },
-    "security": {
-        "uploadPolicy": "DISALLOW_ALL",
-        "uploadRestrictions": [
-            "jpg",
-            "jpeg",
-            "gif",
-            "png",
-            "txt",
-            "pdf",
-            "odp",
-            "ods",
-            "odt",
-            "rtf",
-            "doc",
-            "docx",
-            "xls",
-            "xlsx",
-            "ppt",
-            "pptx",
-            "ogv",
-            "mp4",
-            "webm",
-            "ogg",
-            "mp3",
-            "wav"
-        ]
-    },
-    "upload": {
-    	"overwrite": false,
-    	"imagesOnly": false,
-    	"fileSizeLimit": 30
-    },
-    "exclude": {
-    	"unallowed_files": [".htaccess"],
-    	"unallowed_dirs": ["_thumbs",".CDN_ACCESS_LOGS", "cloudservers"],
-    	"unallowed_files_REGEXP": "/^\\./uis",
-    	"unallowed_dirs_REGEXP": "/^\\./uis"
-    },
-    "images": {
-        "imagesExt": ["jpg",            "jpeg",  "gif", "png"]
-    },
-    "videos": {
-        "showVideoPlayer": true,
-        "videosExt": [
-            "ogv",
-            "mp4",
-            "webm"
-        ],
-        "videosPlayerWidth": 400,
-        "videosPlayerHeight": 222
-    },
-    "audios": {
-        "showAudioPlayer": true,
-        "audiosExt": [
-            "ogg",
-            "mp3",
-            "wav"
-        ]
-    },
-    "extras": {
-        "extra_js": [],
-        "extra_js_async": true
-    },
-    "icons": {
-    	"path": "images/fileicons/",
-    	"directory": "_Open.png",
-    	"default": "default.png"
-    }
-}
-```
+## _images_ section
+
+`imagesExt` Array of accepted images extensions.
+
+## _videos_ section
+
+`showVideoPlayer` Default value _true_. Show browser video player?
+
+`videosExt` Array of videos extensions to embed in player.
+
+`videosPlayerWidth` Default value _400_. Videos player width in pixels
+
+`videosPlayerHeight` Default value _222_. Videos player height in pixels
+
+## _audios_ section
+
+`showAudioPlayer` Default value _true_. Show browser audio player?
+
+`audiosExt` Array of audios extensions to embed in player.
+
+## _extras_ section
+
+`extra_js` Default empty array. Array of javascript files to load. For example use this to load tiny_mce_popup.js
+
+`extra_js_async` Default value _true_. Specify if request is asynchronous or not (takes value _true_ or _false_).
+
+## _icons_ section
+
+`path` Default value _"images/fileicons/"_. Path to icons folder.
+
+`directory` Default value _"_Open.png"_. Default directory icon.
+
+`default` Default value _"default.png"_. Default file icon.
