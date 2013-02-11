@@ -1,7 +1,7 @@
 The Filemanager uses now a JSON file for sharing configuration between the client-side (javascript part) 
  and the server-side (connector part).
 
-The Filemanager is highly customizable by changing vars values into config files.
+The Filemanager is highly customizable by changing vars values into config files. It is organized in sections.
 
 The default configuration file is visible from code source repository : https://github.com/simogeo/Filemanager/blob/master/scripts/filemanager.config.js.default
 
