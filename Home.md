@@ -1,8 +1,10 @@
 # Welcome to the Filemanager wiki!
 
+## Configuration
 
+[[Filemanager configuration file]]
 
-# HowTo
+## HowTo
 [[I get "language file not found" error. How to fix it?]]
 
 [[How to open a given folder different from root folder when opening the filemanager]]
@@ -13,9 +15,9 @@
 
 [[Set up upload restriction on file type]]
 
-# About
+## About
 [[Authors and Contributors]]
 
-# WIP
+## WIP
 
 [[WIP : HTML5 Video player integration]]
