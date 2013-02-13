@@ -45,7 +45,7 @@ The default configuration file is visible from code source repository : https://
 
 `imagesOnly` Default value _false_. If set to _true_, only images are accepted for upload.
 
-`fileSizeLimit` Default value _16_.  File size limit for HTML5 file size check. In MB.
+`fileSizeLimit` Default value _16_.  File size limit for HTML5 and connector file size check. In MB. If set to _auto_ `fileSizeLimit` is estimated by connector itself.
 
 
 ## The _exclude_ section
