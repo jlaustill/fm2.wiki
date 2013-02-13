@@ -6,10 +6,10 @@ It's now possible to log actions. To do so, there is two ways.
 
 Edit your config.filemanager.js file, set `logger` value to _true_ and if you want to change the default path file ('/tmp/filemanager.log') add the key `logfile` with the desired value - see example below :
 
-
+```javascript
    "logger": true,
    "logfile": "C:/filemanager_log.txt"
-
+```
 
 ## The connector way
 
