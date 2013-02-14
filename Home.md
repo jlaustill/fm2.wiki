@@ -2,22 +2,19 @@
 
 ## Configuration
 
-[[Filemanager configuration file]]
+* [[Filemanager configuration file]]
 
 ## HowTo
-[[I get "language file not found" error. How to fix it?]]
-
-[[How to open a given folder different from root folder when opening the filemanager]]
-
-[[How to use the Filemanager from a simple textfield ?]]
-
-[[How to allow users to have their own folder ?]]
-
-[[Set up upload restriction on file type]]
+* [[I get "language file not found" error. How to fix it?]]
+* [[How to open a given folder different from root folder when opening the filemanager]]
+* [[How to use the Filemanager from a simple textfield ?]]
+* [[How to allow users to have their own folder ?]]
+* [[Set up upload restriction on file type]]
+* [[Enable log debug in PHP connector]]
 
 ## About
-[[Authors and Contributors]]
+* [[Authors and Contributors]]
 
 ## WIP
 
-[[WIP : HTML5 Video player integration]]
+* [[WIP : HTML5 Video player integration]]
