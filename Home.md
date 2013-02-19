@@ -5,7 +5,7 @@
 * [[Filemanager configuration file]]
 
 ## Issues
-* [[The filemanager does not work anymore after an update?]]
+* [[The filemanager does not work anymore after last update?]]
 
 ## HowTo
 * [[I get "language file not found" error. How to fix it?]]
