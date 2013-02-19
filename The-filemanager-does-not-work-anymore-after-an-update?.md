@@ -1,1 +1,1 @@
-Please compare [filemanager.config.js.default](https://github.com/simogeo/Filemanager/blob/master/scripts/filemanager.config.js.default) to your JS config file to be sure a new config vars has not be added or renamed.
+**Please compare [filemanager.config.js.default](https://github.com/simogeo/Filemanager/blob/master/scripts/filemanager.config.js.default) to your JS config file to be sure a new config vars has not be added or renamed.**
