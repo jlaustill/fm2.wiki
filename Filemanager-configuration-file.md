@@ -28,7 +28,7 @@ The default configuration file is visible from code source repository : https://
 
 `serverRoot`. By default _true_. By default, the application will search *fileRoot* folder under server root folder. If `fileRoot` is set to _false_, `serverRoot` value is not interpreted by the filemanager -always _true_.
 
-`fileRoot`. Default value _false_. The application will determine the path itself. Can be overwritten, to display a specific folder under server root or a folder not located under Server root directory.
+`fileRoot`. Default value _false_. The application will determine the path itself. Can be overwritten, to display a specific folder under server root or a folder not located under Server root directory. If used with `serverRoot` set to _true_, do not provide initial slash to `fileRoot` value.
 
 `relPath`. Default value _false_. The application will determine the path itself. Can be overwritten, to display a folder not located under Server root directory.
 
