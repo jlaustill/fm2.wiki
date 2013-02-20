@@ -3,7 +3,7 @@
 ## Configuration
 
 * [[Filemanager configuration file]]
-* [[Specify user folder configurations cases]]
+* [[Specify user folder, configurations cases]]
 
 ## Issues
 * [[The filemanager does not work anymore after last update?]]
