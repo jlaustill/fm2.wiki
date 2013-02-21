@@ -5,6 +5,7 @@ The Filemanager is highly customizable by changing vars values into config files
 
 The default configuration file is visible from code source repository : https://github.com/simogeo/Filemanager/blob/master/scripts/filemanager.config.js.default
 
+*For more information on Filemanager setup, see also [[Specify user folder, configurations cases]]*
 
 ## The _options_ section
 
