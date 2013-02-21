@@ -1,3 +1,5 @@
+_All parameters contained in JS config file are detailed on [[Filemanager configuration file]] wiki page. _
+
 ## Default case
 
 Just copy the content of _/scripts/filemanager.config.js.default_ into _/scripts/filemanager.config.js_ and load the filemanager into your web browser, it should work.
