@@ -34,3 +34,7 @@ Set `serverRoot` to _false_ and set `fileRoot` to the desired folder, for exampl
 
 Don't forget the ending slash to `fileRoot` value.
 
+
+## For setting dynamic fileRoot based on session 
+
+see [[How to allow users to have their own folder ?]]
