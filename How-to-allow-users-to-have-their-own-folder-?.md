@@ -10,9 +10,9 @@ $fm->setFileRoot($folderPath);
 
 Note that if `serverRoot` is set to true in _filemanager.config.js_. $_SERVER['DOCUMENT_ROOT'] will be added automatically to the given var.
 
-3. Then, open your scripts/filemanager.config.js, and make sure the `fileRoot` is set to '/';
+3. Then, open your scripts/filemanager.config.js, and **make sure the `fileRoot` is set to '/'**;
 
-4. Don't forget to add session_start() to filemanager.php!
+4. Don't forget to add **session_start()** to filemanager.php!
 
 5. that's all!
 
