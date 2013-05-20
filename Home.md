@@ -13,6 +13,7 @@
 * [[How to open a given folder different from root folder when opening the filemanager]]
 * [[How to use the Filemanager from a simple textfield ?]]
 * [[How to allow users to have their own folder ?]]
+* [[How to change files and folders order in list?]]
 * [[Set up upload restriction on file type]]
 * [[Enable log debug in PHP connector]]
 
