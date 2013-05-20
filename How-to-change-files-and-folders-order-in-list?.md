@@ -5,16 +5,16 @@ The `fileSorting` option into [[Filemanager configuration file]] allows user to 
 
 
 ## Alphabetical Order : "NAME_*"
-* "NAME_DESC" : will organize the list without separating files and folders. It will display both of them in alphabetical order. Numeric will be displayed first.
+* _"NAME_DESC"_ : will organize the list without separating files and folders. It will display both of them in alphabetical order. Numeric will be displayed first.
 
-* "NAME_ASC" : will organize the list without separating files and folders. It will display both of them from Z to A, and numeric.
+* _"NAME_ASC"_ : will organize the list without separating files and folders. It will display both of them from Z to A, and numeric.
 
 ## Separated files and folders 
-* "TYPE_DESC" : will organize the list separating files and folders. Files will be displayed first. If `fileSorting` option is not given or takes 'default' value, the "TYPE_DESC" settings will apply.
+* _"TYPE_DESC"_ : will organize the list separating files and folders. Files will be displayed first. If `fileSorting` option is not given or takes _'default'_ value, the _"TYPE_DESC"_ settings will apply.
 
-* "TYPE_ASC" : will organize the list separating files and folders. Folders will be displayed first.
+* _"TYPE_ASC"_ : will organize the list separating files and folders. Folders will be displayed first.
 
 ## Ordered on modification dates 
-* "MODIFIED_DESC" : will organize the list depending on the modification dates. Elder files/folders will be displayed at the end.
+* _"MODIFIED_DESC"_ : will organize the list depending on the modification dates. Elder files/folders will be displayed at the end.
 
-* "MODIFIED_ASC" : will organize the list depending on the modification dates. Elder files/folders will be displayed first.
+* _"MODIFIED_ASC"_ : will organize the list depending on the modification dates. Elder files/folders will be displayed first.
