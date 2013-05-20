@@ -25,6 +25,10 @@ The default configuration file is visible from code source repository : https://
 
 `showThumbs` Default value _true_. Show image previews in grid/list views?
 
+`searchBox` Default value _true_. Display search box on the bottom (left) to let user filter results on special files. Can take value _true_ or _false_.
+
+`fileSorting`: Default value _default_. Can take value "_default_", "_NAME_ASC_", "_NAME_DESC_", "_TYPE_ASC_", "_TYPE_DESC_", "_MODIFIED_ASC_", "_MODIFIED_DESC_", see [specific page for options](How to change files and folders order in list?).
+
 `chars_only_latin`: Default value _true_. To allow non-latin characters into folders name, just set it to _false_.
 
 `dateFormat` Default value _"d M Y H:i"_. Format of the date to display, related to connector. For example see date function page for PHP : http://www.php.net/manual/en/function.date.php 
