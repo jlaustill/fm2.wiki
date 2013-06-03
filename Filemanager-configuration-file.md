@@ -65,9 +65,9 @@ The default configuration file is visible from code source repository : https://
 
 `unallowed_folders` Array of folders excluded from listing.
 
-`unallowed_files` Files excluded from listing, using REGEX.
+`unallowed_files_REGEXP` Files excluded from listing, using REGEX.
 
-`unallowed_folders` Folders excluded from listing, using REGEX.
+`unallowed_folders_REGEXP` Folders excluded from listing, using REGEX.
 
 ## The _images_ section
 
