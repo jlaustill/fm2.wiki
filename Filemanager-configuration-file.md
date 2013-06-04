@@ -27,6 +27,8 @@ The default configuration file is visible from code source repository : https://
 
 `searchBox` Default value _true_. Display search box on the bottom (left) to let user filter results on special files. Can take value _true_ or _false_.
 
+`listFiles` Default value _true_. Display files in right column (filetree). If set to _false_, will display only folders. Can take value _true_ or _false_.
+
 `fileSorting`: Default value _default_. Can take value "default", "NAME_ASC", "NAME_DESC", "TYPE_ASC", "TYPE_DESC", "MODIFIED_ASC", "MODIFIED_DESC", see [specific page for options](https://github.com/simogeo/Filemanager/wiki/How-to-change-files-and-folders-order-in-list%3F).
 
 `chars_only_latin`: Default value _true_. To allow non-latin characters into folders name, just set it to _false_.
