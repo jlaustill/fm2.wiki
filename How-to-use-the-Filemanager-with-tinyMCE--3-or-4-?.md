@@ -2,6 +2,8 @@ A [dedicated page](http://www.tinymce.com/wiki.php/TinyMCE3x:How-to_implement_a_
 
 Few changes are required for TinyMCE 4, please see the code below :
 
+```javascript
+
     file_browser_callback : function(field_name, url, type, win) { 
 		    
 	            // from http://andylangton.co.uk/blog/development/get-viewport-size-width-and-height-javascript
@@ -28,5 +30,6 @@ Few changes are required for TinyMCE 4, please see the code below :
 		    });		    
 
 		}
+```
 
 Note that `field_name` parameter passed into the url is mandatory to return back the value. 
