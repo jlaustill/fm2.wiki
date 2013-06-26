@@ -4,6 +4,13 @@ Few changes are required for TinyMCE 4, please see the code below :
 
     file_browser_callback : function(field_name, url, type, win) { 
 		
+                    var w = window,
+	            d = document,
+	            e = d.documentElement,
+	            g = d.getElementsByTagName('body')[0],
+	            x = w.innerWidth || e.clientWidth || g.clientWidth,
+	            y = w.innerHeight|| e.clientHeight|| g.clientHeight;
+
 		    var cmsURL = 'index.html?&field_name='+field_name+'&lang='+tinymce.settings.language;
 		    
 		    if(type == 'image') {		    
@@ -13,8 +20,8 @@ Few changes are required for TinyMCE 4, please see the code below :
 		    tinyMCE.activeEditor.windowManager.open({
 		        file : cmsURL,
 		        title : 'Filemanager',
-		        width : window.innerWidth * 0.8,
-		        height : window.innerHeight * 0.8,
+		        width : x * 0.8,
+		        height : y * 0.8,
 		        resizable : "yes",
 		        close_previous : "no"
 		    });		    
