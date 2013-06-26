@@ -1,4 +1,6 @@
+A [dedicated page](http://www.tinymce.com/wiki.php/TinyMCE3x:How-to_implement_a_custom_file_browser) explains how to integrate an external Filemanager to TinyMCE v3.
 
+Few changes are required for TinyMCE 4, please see the code below :
 
     file_browser_callback : function(field_name, url, type, win) { 
 		
@@ -18,3 +20,5 @@
 		    });		    
 
 		}
+
+Note that `field_name` parameter passed into the url is mandatory to return back the value. 
