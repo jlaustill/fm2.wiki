@@ -3,8 +3,9 @@ A [dedicated page](http://www.tinymce.com/wiki.php/TinyMCE3x:How-to_implement_a_
 Few changes are required for TinyMCE 4, please see the code below :
 
     file_browser_callback : function(field_name, url, type, win) { 
-		
-                    var w = window,
+		    
+	            // from http://andylangton.co.uk/blog/development/get-viewport-size-width-and-height-javascript
+	            var w = window,
 	            d = document,
 	            e = d.documentElement,
 	            g = d.getElementsByTagName('body')[0],
