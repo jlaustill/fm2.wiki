@@ -15,6 +15,7 @@
 * [[How to allow users to have their own folder ?]]
 * [[How to change files and folders order in list?]]
 * [[Set up upload restriction on file type]]
+* [How to use the Filemanager with tinyMCE 3 or 4 ?](https://github.com/simogeo/Filemanager/wiki/How-to-use-the-Filemanager-with-tinyMCE--3-or-4-%3F)
 * [[Enable log debug in PHP connector]]
 
 ## About
