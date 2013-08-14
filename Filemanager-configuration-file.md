@@ -25,6 +25,8 @@ The default configuration file is visible from code source repository : https://
 
 `showThumbs` Default value _true_. Show image previews in grid/list views?
 
+`"generateThumbnails` Default value _true_. Generate thumbnails using PHP to increase performance on listing directory. Can take value _true_ or _false_. **Unfortunately, today, it only works with default _fileRoot_ settings**.
+
 `searchBox` Default value _true_. Display search box on the bottom (left) to let user filter results on special files. Can take value _true_ or _false_.
 
 `listFiles` Default value _true_. Display files in right column (filetree). If set to _false_, will display only folders. Can take value _true_ or _false_.
