@@ -43,6 +43,8 @@ The default configuration file is visible from code source repository : https://
 
 `relPath`. Default value _false_. The application will determine the path itself. Can be overwritten, to display a folder not located under Server root directory.
 
+`capabilities`. Take an array as value. By default, all capabilities handled by the application are available : _["select", "download", "rename", "move", "delete"]_. You can restrict it by suppressing some of them. 
+
 `logger`. Default value _false_. If set to _true_ the filemanager will log servcer-side action into _/tmp/filemanager.log_ file by default. If you want to change the default file path , **add the key `logfile`** to the JSON file with the desired value - for example : `"logfile": "C:/filemanager_log.txt"`
 
 `plugins`. Plugins to init. Implementation not completed yet.
