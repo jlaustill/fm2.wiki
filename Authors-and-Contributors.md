@@ -7,6 +7,7 @@
 * Claude Paroz (maintainer)
 * Matheus Fraguas (ASP connector)
 * Stefano Gualdi (jQuery 1.5 core update)
+* [Zapik](https://github.com/zapik) (move method first implementation - PHP connector)
 
 
 #Translation
