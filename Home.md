@@ -4,6 +4,7 @@
 
 * [[Filemanager configuration file]]
 * [[Specify user folder, configuration cases]]
+* [[Security concern]]
 
 ## Issues
 * [[The filemanager does not work anymore after last update?]]
