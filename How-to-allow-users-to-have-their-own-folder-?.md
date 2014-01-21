@@ -8,7 +8,7 @@ $fm = new Filemanager();
 $fm->setFileRoot($folderPath);
 ```
 
-Note that if `serverRoot` is set to true in _filemanager.config.js_. $_SERVER['DOCUMENT_ROOT'] will be added automatically to the given var.
+Note that if `serverRoot` is set to true in _filemanager.config.js_. `$_SERVER['DOCUMENT_ROOT']` will be added automatically to the given var.
 
 3. Then, open your scripts/filemanager.config.js, and **make sure the `fileRoot` is set to '/'**;
 
