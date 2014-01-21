@@ -1,0 +1,20 @@
+Since the Filemanager is able to manipulate files on your server, it is necessary to secure safely your application.
+
+# Grant privileges to wanted users only.
+
+By default, everyone is able to use the Filemanager. This is because you want you to be able to fix your **own rules** with your **own authentication mechanism**.
+
+Deploying the Filemanager in a production environnement, you should adapt [filemanager.php](https://github.com/simogeo/Filemanager/blob/master/connectors/php/filemanager.php#L25) file in PHP connector to be sure only wanted users can use it :
+
+```php
+function auth() {
+  if(isset($_SESSION['authenticated']) && $_SESSION['user_type'] ==  'admin') return true;
+  else return false;
+}
+```
+
+# Configuration - security options
+
+Please refer to the [security section on the configuration page](https://github.com/simogeo/Filemanager/wiki/Filemanager-configuration-file#the-security-section).
+
+We encourage you to use the default _uploadPolicy_ (`DISALLOW_ALL`) and specify the allowed files extension.
