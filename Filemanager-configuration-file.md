@@ -79,6 +79,8 @@ The default configuration file is visible from code source repository : https://
 
 `imagesExt` Array of accepted images extensions.
 
+`resize`. Contains an associative arrays with 3 entries : `enabled` (takes values _true_ or _false_), `maxWidth` and `maxHeight` (are expressed in pixels). Adjust settings to your needs. By default resize is enabled.
+
 ## The _videos_ section
 
 `showVideoPlayer` Default value _true_. Show browser video player?
