@@ -19,6 +19,8 @@ The default configuration file is visible from code source repository : https://
 
 `showFullPath` Default value _false_. Display full path or not.
 
+`showTitleAttr` Default value _false_. Display title attributes on mouse hover (main panel only).
+
 `browseOnly` Default value _false_. Allow users to browse only. Prevent upload/dowload and others interactions.
 
 `showConfirmation` Default value _true_. Do show a confirmation message after running actions
