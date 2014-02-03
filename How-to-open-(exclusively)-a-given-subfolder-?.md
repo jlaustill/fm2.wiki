@@ -5,3 +5,8 @@ http://mydomain.tld/filemanager/index.html?exclusiveFolder=my/sub/folder/
 The given path should take the value from fileRoot folder value.
 
 To be clear, if _fileRoot_ = "/home/user/files/", the filemanager will **ONLY** open  the folder  _/home/user/files/my/sub/folder/_.
+
+### Permissions on folder
+**Notice that this method is not safe to prevent users for browsing the default root folder.** This is not a permission mechanism. It just applies on displaying files.
+
+Please, do use the [connector technique](https://github.com/simogeo/Filemanager/wiki/How-to-allow-users-to-have-their-own-folder-%3F) to prevent users to access unwanted/forbidden folders.
