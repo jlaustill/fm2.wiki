@@ -6,6 +6,8 @@ The given path should take the value from fileRoot folder value.
 
 To be clear, if _fileRoot_ = "/home/user/files/", the filemanager will **ONLY** open  the folder  _/home/user/files/my/sub/folder/_.
 
+See also : [[Passing parameters to the FM]]
+
 ### Permissions on folder
 **Notice that this method is not safe to prevent users for browsing the default root folder.** This is not a permission mechanism. It just applies on displaying files.
 
