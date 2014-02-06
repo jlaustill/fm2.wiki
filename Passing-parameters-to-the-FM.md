@@ -23,4 +23,5 @@ Be careful, this will allow restrict the view but it can be changed easily by us
 ## Restrict the view to images
 
 You can show only images by passing `type=iamges` into the URL with. See example below : 
+
 http://fm.linea21.com/index.html?type=images
