@@ -4,7 +4,11 @@ Since the Filemanager is able to manipulate files on your server, it is necessar
 
 By default, everyone is able to use the Filemanager. This is because you want you to be able to fix your **own rules** with your **own authentication mechanism**.
 
-Deploying the Filemanager in a production environnement, you should adapt [filemanager.php](https://github.com/simogeo/Filemanager/blob/master/connectors/php/filemanager.php#L25) file in PHP connector to be sure only wanted users can use it :
+Deploying the Filemanager in a production environment, copy/paste the [/connectors/php/default.config.php](https://github.com/simogeo/Filemanager/blob/master/connectors/php/default.config.php5) file to **/connectors/php/user.config.php** and implement your own `auth()` function  to be sure only wanted users can use it.
+
+If **/connectors/php/user.config.php** exists, the default configuration file will simply be ignored.
+
+Here comes an example of a custom auth() function :
 
 ```php
 function auth() {
