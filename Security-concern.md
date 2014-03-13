@@ -15,13 +15,17 @@ The **user.config.php** file should at least :
 
 
 
-Here comes an example of a custom auth() function :
+Here comes an example of a user defined config file :
 
 ```php
+<?php
 function auth() {
   if(isset($_SESSION['authenticated']) && $_SESSION['user_type'] ==  'admin') return true;
   else return false;
 }
+
+$fm = new Filemanager();
+?>
 ```
 
 # Configuration - security options
