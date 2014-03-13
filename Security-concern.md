@@ -8,6 +8,13 @@ Deploying the Filemanager in a production environment, copy/paste the [/connecto
 
 If **/connectors/php/user.config.php** exists, the default configuration file will simply be ignored.
 
+The **user.config.php** file should at least :
+
+1. declare the `auth()` function
+2. instantiate the Filemanager, named as follow : `$fm = new Filemanager();`
+
+
+
 Here comes an example of a custom auth() function :
 
 ```php
