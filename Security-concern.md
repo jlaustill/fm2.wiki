@@ -22,3 +22,7 @@ function auth() {
 Please refer to the [security section on the configuration page](https://github.com/simogeo/Filemanager/wiki/Filemanager-configuration-file#the-security-section).
 
 We encourage you to use the default _uploadPolicy_ (`DISALLOW_ALL`) and specify the allowed files extension.
+
+# Server scripts execution disabled
+
+By default, all server scripts execution are disabled in the default `userfiles` folder. See [.htaccess](https://github.com/simogeo/Filemanager/blob/master/userfiles/.htaccess) and [IIS](https://github.com/simogeo/Filemanager/blob/master/userfiles/web.config) files content.
