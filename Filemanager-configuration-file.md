@@ -99,6 +99,19 @@ The default configuration file is visible from code source repository : https://
 
 `audiosExt` Array of audios extensions to embed in player.
 
+## The _edit_ section
+
+`enabled` Default value _true_. Enable online edit
+
+`lineNumbers` Default value _true_. Display line numbers into the editor
+
+`lineWrapping` Default value _true_. Enable wrapping into the editor
+
+
+`theme` Default value _elegant_. Set the editor theme. Available themes are listed [here](https://github.com/simogeo/Filemanager/tree/master/scripts/codeMirror/theme/) (do not include css extension).
+
+`editExt` Array of files extensions for online edition.
+
 ## The _extras_ section
 
 `extra_js` Default empty array. Array of javascript files to load. For example use this to load tiny_mce_popup.js
