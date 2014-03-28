@@ -107,6 +107,7 @@ The default configuration file is visible from code source repository : https://
 
 `lineWrapping` Default value _true_. Enable wrapping into the editor
 
+`codeHighlight`Default value _false_. Enable code highlighter. This feature may slow-down the filemanager.
 
 `theme` Default value _elegant_. Set the editor theme. Available themes are listed [here](https://github.com/simogeo/Filemanager/tree/master/scripts/codeMirror/theme/) (do not include css extension).
 
