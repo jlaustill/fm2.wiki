@@ -26,7 +26,3 @@
 
 ## About
 * [[Authors and Contributors]]
-
-## WIP
-
-* [[WIP : HTML5 Video player integration]]
