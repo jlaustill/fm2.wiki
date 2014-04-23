@@ -11,15 +11,17 @@
 * [[The filemanager does not work anymore after last update?]]
 
 ## HowTo
-* [[I get "language file not found" error. How to fix it?]]
+
 * [[How to open a given folder different from root folder when opening the filemanager?]]
 * [[How to open (exclusively) a given subfolder ?]]
 * [[How to use the Filemanager with colorbox ?]]
+* [[How to open the Filemanager from CKEditor in a modal window ?]]
 * [[How to use the Filemanager from a simple textfield ?]]
 * [[How to allow users to have their own folder ?]]
 * [[How to change files and folders order in list?]]
 * [[Set up upload restriction on file type]]
 * [How to use the Filemanager with tinyMCE 3 or 4 ?](https://github.com/simogeo/Filemanager/wiki/How-to-use-the-Filemanager-with-tinyMCE--3-or-4-%3F)
+* [[I get "language file not found" error. How to fix it?]]
 * [[Enable log debug in PHP connector]]
 
 ## About
