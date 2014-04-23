@@ -1,8 +1,6 @@
 There is 2 ways to restrict upload regarding file extension with a logic similar to [Apache access control](http://httpd.apache.org/docs/2.2/howto/access.html).
 
-By default the following extensions are allowed for upload into Filemanager :
-
-> _jpg, jpeg, gif, png, txt, pdf, odp, ods, odt, rtf, doc, docx, xls, xlsx, ppt, pptx, ogv, mp4, webm._
+By default, [allowed extensions](https://github.com/simogeo/Filemanager/blob/master/scripts/filemanager.config.js.default#L29) are listed as an array into `uploadRestrictions` variable.
 
 In _scripts/filemanager.config.js_  find the Security policy section and edit config variables :
 
