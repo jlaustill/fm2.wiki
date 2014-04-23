@@ -1,6 +1,6 @@
-It is possible to integrate Filemanager in CKEditor in a modal window. This shouls be done when instantiating CKEditor itself.
+It is possible to integrate Filemanager to CKEditor in a modal window mode. This should be done when instantiating CKEditor itself.
 
-Saying you have a textarea named 'editor1'. The Javascript part would be :
+With the assertion you have a HTML textarea tag named 'editor1'. The Javascript part would be the normal instantiation followed by a `dialogDefinition` instruction :
 
 ```javascript
 CKEDITOR.replace('editor1');
@@ -43,7 +43,11 @@ CKEDITOR.on('dialogDefinition', function (event)
 	    }); // dialogDefinition
 ```
 
-Notice that the script use an iframe. The Iframe can be styled using CSS. Here comes the default proposed style. You can change it to whatever you wan or set it dynamically using jquery .css() syntax.
+Note that `CKEditorFuncNum`, `CKEditorCleanUpFuncNum`and `CKEditor` are mandatory parameters.
+
+Since the script uses an iframe, it can be styled using CSS. You can change it to whatever you want or set it dynamically using jquery *.css()* syntax. 
+
+Here comes the default proposed style (based on default CKEditor style) :
 
 ```css
 .fm-modal {
@@ -62,7 +66,7 @@ Notice that the script use an iframe. The Iframe can be styled using CSS. Here c
 }
 ```
 
-The whole file content would be something similar to : 
+A full example page is given below. It requires CKEditor installation to work correctly :
 
 ```html
 <!DOCTYPE html>
@@ -71,7 +75,7 @@ The whole file content would be something similar to :
 <meta http-equiv="content-type" content="text/html; charset=utf-8" />
 <title>File Manager</title>
 <script src="//ajax.googleapis.com/ajax/libs/jquery/1.9.0/jquery.min.js"></script>
-<script src="./test/ckeditor/ckeditor.js"></script>
+<script src="./ckeditor/ckeditor.js"></script>
 <style type="text/css">
 .fm-modal {
 	z-index: 10011; /** Because CKEditor image dialog was at 10010 */
@@ -139,4 +143,4 @@ CKEDITOR.on('dialogDefinition', function (event)
 
 ```
 
-Thanks a lot to @romland for [sharing this tip](https://github.com/simogeo/Filemanager/issues/205#issuecomment-41107543)!
+Thanks to @romland for [sharing this tip](https://github.com/simogeo/Filemanager/issues/205#issuecomment-41107543)!
