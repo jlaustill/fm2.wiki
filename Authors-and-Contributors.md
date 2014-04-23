@@ -34,7 +34,8 @@
 * Vietnamese : [[http://forum.filemanager.corefive.com/topic/filemanager-localized-version#18308000000256149]]
 
 #Miscellaneous
-TinyMCE integration : [[https://github.com/claudep]]
+* TinyMCE integration : [[https://github.com/claudep]]
+* CKEditor modal window integration : [[https://github.com/romland]]
 
 *if you think your name should be there, contact us!*
 
