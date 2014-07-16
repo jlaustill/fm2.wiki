@@ -53,12 +53,17 @@ The default configuration file is visible from code source repository : https://
 
 ## The _security_ section
 
+`allowChangeExtensions`: Default value is _false_. Allow users to change extension when renaming files.
+
+`allowNoExtension`: Default value is _false_. If set to _true_, allow users to upload file with no extension.
+
 `uploadPolicy`. Default value _"DISALLOW_ALL"_. takes value "ALLOW_ALL" / "DISALLOW_ALL". If is set to "DISALLOW_ALL", only files with extensions contained in _uploadRestrictions_ array will be allowed. If is set to "ALLOW_ALL", all files will be accepted for upload except for files with extensions contained in _uploadRestrictions_.
 
 `uploadRestrictions`. Fix restrictions on upload checking extension files. 
 
 
 ## The _upload_ section
+
 
 `overwrite` Default value _false_. If set to _true_, files will be overwritten on uploads if they have same names. If set to _false_, an index will be added.
 
