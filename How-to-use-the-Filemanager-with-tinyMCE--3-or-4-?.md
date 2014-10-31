@@ -14,7 +14,7 @@ Few changes are required for TinyMCE 4, please see the code below :
 	            x = w.innerWidth || e.clientWidth || g.clientWidth,
 	            y = w.innerHeight|| e.clientHeight|| g.clientHeight;
 
-		    var cmsURL = 'index.html?&field_name='+field_name+'&lang='+tinymce.settings.language;
+		    var cmsURL = 'index.html?&field_name='+field_name+'&langCode='+tinymce.settings.language;
 		    
 		    if(type == 'image') {		    
 		    	cmsURL = cmsURL + "&type=images";
