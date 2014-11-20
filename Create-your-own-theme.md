@@ -9,3 +9,7 @@ Just copy-paste the default theme located in '_themes_' folder. Rename it and tw
 
 ## Set-up the application
 To make changes applied, don't forget to stipulate the name of the new theme into your '_filemanager.config.js_' file : `"theme": "mynewTheme",`
+
+## Want to share your theme or propose a new theme into the trunk version ?
+
+Please send me an email simon [__at__]linea21.com
