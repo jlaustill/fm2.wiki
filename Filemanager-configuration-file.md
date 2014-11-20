@@ -13,6 +13,8 @@ The default configuration file is visible from code source repository : https://
 
 `lang` Default value _"php"_. Set this to the server side language you wish to use - options: php, jsp, lasso, asp, cfm, ashx, asp, pl.
 
+`theme` Default value _"default"_. You can create your own theme.
+
 `defaultViewMode` Default value _"grid"_. Set default view mode : 'grid' or 'list'
 
 `autoload` Default value _true_. Autoload text in GUI - If set to false, set values manually into the HTML file
