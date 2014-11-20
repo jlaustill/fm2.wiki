@@ -12,4 +12,4 @@ To make changes applied, don't forget to stipulate the name of the new theme int
 
 ## Want to share your theme or propose a new theme into the trunk version ?
 
-Please send me an email simon [__at__]linea21.com
+Please send me an email simon [__at__] linea21.com
