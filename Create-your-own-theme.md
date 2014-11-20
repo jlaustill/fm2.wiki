@@ -12,7 +12,7 @@ To make changes applied, don't forget to stipulate the name of the new theme int
 
 Here is an example : 
 
-![Grey theme](http://i60.tinypic.com/mn2tsg.png)
+![Grey theme](http://i60.tinypic.com/200v6fo.png)
 
 ## Want to share your theme or propose a new theme into the trunk version ?
 
