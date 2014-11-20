@@ -10,7 +10,7 @@ Just copy-paste the default theme located in '_themes_' folder. Rename it and tw
 ## Set-up the application
 To make changes applied, don't forget to stipulate the name of the new theme into your '_filemanager.config.js_' file : `"theme": "mynewTheme",`
 
-Here is an example : 
+Here is an example of `flat-grey` theme : 
 
 ![Grey theme](http://i60.tinypic.com/200v6fo.png)
 
