@@ -9,6 +9,7 @@
 
 ## HowTo
 
+* [[Create your own theme]]
 * [[How to open a given folder different from root folder when opening the filemanager?]]
 * [[How to open (exclusively) a given subfolder ?]]
 * [[How to use the Filemanager with colorbox ?]]
@@ -26,3 +27,7 @@
 
 ## About
 * [[Authors and Contributors]]
+
+## They use the Filemanager
+
+* [Add your project/name here !](https://github.com/simogeo/Filemanager/wiki/They-use-Filemanager) 
