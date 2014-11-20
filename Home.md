@@ -30,4 +30,4 @@
 
 ## They use the Filemanager
 
-* [Add your project/name here !](https://github.com/simogeo/Filemanager/wiki/They-use-Filemanager) 
+* [See references and add your project/name here !](https://github.com/simogeo/Filemanager/wiki/They-use-Filemanager) 
