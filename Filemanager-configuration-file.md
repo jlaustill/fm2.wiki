@@ -120,6 +120,16 @@ The default configuration file is visible from code source repository : https://
 
 `editExt` Array of files extensions for online edition.
 
+## The _customScrollbar_ section
+
+You can enable the [jquery custom scrollbar plugin](https://github.com/malihu/malihu-custom-scrollbar-plugin) to enhance UI. Notice, that this will decrease FM loading speed.
+
+`enabled` Default value _false_. Enable it by passing the value _true_.
+
+`theme` Default value _true_. Specify the scrollbar theme you want to use. See [available options](http://manos.malihu.gr/repository/custom-scrollbar/demo/examples/scrollbar_themes_demo.html).
+
+`button` Default value _true_. Add buttons to scrollbars (takes value _true_ or _false_).
+
 ## The _extras_ section
 
 `extra_js` Default empty array. Array of javascript files to load. For example use this to load tiny_mce_popup.js
