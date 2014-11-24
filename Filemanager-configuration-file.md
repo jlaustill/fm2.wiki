@@ -13,7 +13,7 @@ The default configuration file is visible from code source repository : https://
 
 `lang` Default value _"php"_. Set this to the server side language you wish to use - options: php, jsp, lasso, asp, cfm, ashx, asp, pl.
 
-`theme` Default value _"default"_. 3 themes are available in the package: `default`, `flat-turquoise` and `flat-oil`. You can create your own theme, simply by [following instructions](https://github.com/simogeo/Filemanager/wiki/Create-your-own-theme).
+`theme` Default value _"flat-dark"_. 3 themes are available in the package: `default`, `flat-dark`, `flat-turquoise` and `flat-oil`. You can create your own theme, simply by [following instructions](https://github.com/simogeo/Filemanager/wiki/Create-your-own-theme).
 
 `defaultViewMode` Default value _"grid"_. Set default view mode : 'grid' or 'list'
 
