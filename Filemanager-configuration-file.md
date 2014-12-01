@@ -55,6 +55,8 @@ The default configuration file is visible from code source repository : https://
 
 ## The _security_ section
 
+`allowFolderDownload`: Default value is _false_. Allow users to download a Zip archive of a specific folder and contents (including subfolders).
+
 `allowChangeExtensions`: Default value is _false_. Allow users to change extension when renaming files.
 
 `allowNoExtension`: Default value is _false_. If set to _true_, allow users to upload file with no extension.
