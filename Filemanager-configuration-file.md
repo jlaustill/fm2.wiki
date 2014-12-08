@@ -68,6 +68,9 @@ The default configuration file is visible from code source repository : https://
 
 ## The _upload_ section
 
+`multiple` Default value _true_. Do enable multiple uploads, rely on [dropzonejs](http://dropzonejs.com/).
+
+`number` Default value _5_. Only used when `multiple` is set to __true__. Maximum number of files to handle on each Upload request.
 
 `overwrite` Default value _false_. If set to _true_, files will be overwritten on uploads if they have same names. If set to _false_, an index will be added.
 
