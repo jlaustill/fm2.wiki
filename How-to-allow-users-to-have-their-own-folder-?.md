@@ -10,13 +10,13 @@ $fm = new Filemanager();
 $fm->setFileRoot($folderPath);
 ```
 
-Don't forget to redefined the auth() function
+Don't forget to redefined the auth() function, see example below : 
 
 ```php
 function auth() {
-// You can insert your own code over here to check if the user is authorised.
-// If you use a session variable, you've got to start the session first (session_start())
-return true;
+   // You can insert your own code over here to check if the user is authorised.
+   if(isset($_SESSION['isAllowed'])) return true;
+   return false;
 }
 ```
 
@@ -24,9 +24,7 @@ Note that if `serverRoot` is set to true in _filemanager.config.js_. `$_SERVER['
 
 3. Then, open your scripts/filemanager.config.js, and **make sure the `fileRoot` is set to '/'**;
 
-4. Don't forget to add **session_start()** to filemanager.php!
-
-5. that's all!
+4. that's all!
 
 
 ## With version <= 0.8
