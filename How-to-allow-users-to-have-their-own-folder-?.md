@@ -1,11 +1,23 @@
 ## With current version
 
-1. Edit _filemanager.php_ file to set dynamically your folder path with session var, for example.
+1. Create a  _user.config.php_ file to set dynamically your folder path with session var, for example.
 
 ```php
+session_start();
+
 $folderPath = '/assets/userfiles/' . $_SESSION['userfoldername'].'/';
 $fm = new Filemanager();
 $fm->setFileRoot($folderPath);
+```
+
+Don't forget to redefined the auth() function
+
+```php
+function auth() {
+// You can insert your own code over here to check if the user is authorised.
+// If you use a session variable, you've got to start the session first (session_start())
+return true;
+}
 ```
 
 Note that if `serverRoot` is set to true in _filemanager.config.js_. `$_SERVER['DOCUMENT_ROOT']` will be added automatically to the given var.
