@@ -19,7 +19,7 @@
 * Chinese (traditional) : James [[jahu622@gmail.com]] 
 * Czech : hoB [[rihapa01@gmail.com]] and Martin Havelka [[base@arnoost.com]]
 * Danish : http://www.marci.dk/
-* Dutch : Riaan Los and [[http://forum.filemanager.corefive.com/#User/kriddy]]
+* Dutch : Riaan Los
 * English : Jason Huck
 * Finnish : Teemu Rasi
 * French  : Simon Georget
@@ -29,10 +29,9 @@
 * Japanese : Andrea Belvedere [[https://github.com/hayate]]
 * Polish : ?
 * Portuguese : Matheus Fraguas [[webmaster@seven.com.br]]
-* Russian : Constantine Zykov [[http://forum.filemanager.corefive.com/#User/constantine_z]]
+* Russian : Constantine Zykov 
 * Spanish : [[https://github.com/dobleD]]
 * Swedish : Göran Ehrsson, [[https://github.com/goeh]]
-* Vietnamese : [[http://forum.filemanager.corefive.com/topic/filemanager-localized-version#18308000000256149]]
 
 #Miscellaneous
 * TinyMCE integration : [[https://github.com/claudep]]
