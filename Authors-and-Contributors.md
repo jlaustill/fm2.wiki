@@ -17,7 +17,7 @@
 * Catalan : [[https://github.com/dobleD]]
 * Chinese : Yang Li
 * Chinese (traditional) : James [[jahu622@gmail.com]] 
-* Czech : hoB [[rihapa01@gmail.com]]
+* Czech : hoB [[rihapa01@gmail.com]] and Martin Havelka [[base@arnoost.com]]
 * Danish : http://www.marci.dk/
 * Dutch : Riaan Los and [[http://forum.filemanager.corefive.com/#User/kriddy]]
 * English : Jason Huck
