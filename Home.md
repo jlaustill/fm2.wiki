@@ -21,6 +21,7 @@
 * [How to use the Filemanager with tinyMCE 3 or 4 ?](https://github.com/simogeo/Filemanager/wiki/How-to-use-the-Filemanager-with-tinyMCE--3-or-4-%3F)
 * [[I get "language file not found" error. How to fix it?]]
 * [[Enable log debug in PHP connector]]
+* [[Integrate the Filemanager with Laravel]]
 
 ## Issues
 * [[The filemanager does not work anymore after last update?]]
