@@ -26,6 +26,8 @@ Note that if `serverRoot` is set to true in _filemanager.config.js_. `$_SERVER['
 
 3. that's all!
 
+**Note that you may use `baseUrl` to retrieve the right path to files**, see also #339.
+
 
 ## With version <= 0.8
 1. Go to the file where you are calling the script from and create your user session (unique id or name), and store in a session, eg. $_SESSION['userfoldername']
