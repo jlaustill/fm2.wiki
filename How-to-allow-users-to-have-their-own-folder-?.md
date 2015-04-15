@@ -26,7 +26,7 @@ Note that if `serverRoot` is set to true in _filemanager.config.js_. `$_SERVER['
 
 3. that's all!
 
-**Note that you may use `baseUrl` to retrieve the right path to files**, see also #339.
+**Note that you may use `baseUrl` to retrieve the right path to files**, see also [issue #339](https://github.com/simogeo/Filemanager/issues/339).
 
 
 ## With version <= 0.8
