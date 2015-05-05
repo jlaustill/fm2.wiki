@@ -1,8 +1,8 @@
 There is 2 ways to restrict upload regarding file extension with a logic similar to [Apache access control](http://httpd.apache.org/docs/2.2/howto/access.html).
 
-By default, [allowed extensions](https://github.com/simogeo/Filemanager/blob/master/scripts/filemanager.config.js.default#L29) are listed as an array into `uploadRestrictions` variable.
+By default, [allowed extensions](https://github.com/simogeo/Filemanager/blob/master/scripts/filemanager.config.js.default#L32) are listed as an array into `uploadRestrictions` variable.
 
-In _scripts/filemanager.config.js_  find the Security policy section and edit config variables :
+In _scripts/filemanager.config.js_  find the [Security policy section](https://github.com/simogeo/Filemanager/wiki/Filemanager-configuration-file#the-security-section) and edit config variables :
 
 ```javascript
     //Security policy : take value "ALLOW_ALL" / "DISALLOW_ALL"
