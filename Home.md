@@ -23,8 +23,7 @@
 * [[Enable log debug in PHP connector]]
 * [[Integrate the Filemanager with Laravel]]
 
-## Issues
-* [[The filemanager does not work anymore after last update?]]
+## [[FAQ and common issues]]
 
 ## About
 * [[Authors and Contributors]]
