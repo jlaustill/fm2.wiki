@@ -25,6 +25,7 @@
 * Finnish : Teemu Rasi
 * French  : Simon Georget
 * German : ?
+* Greek : George [[info@wst.gr]]
 * Hungarian : Gergely Zayzon
 * Italian : Giuseppe Masi
 * Japanese : Andrea Belvedere [[https://github.com/hayate]]
