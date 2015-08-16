@@ -111,6 +111,16 @@ The default configuration file is visible from code source repository : https://
 
 `audiosExt` Array of audios extensions to embed in player.
 
+## The _pdfs_ section
+
+`showPdfReader` Default value _true_. Show PDF online ?
+
+`pdfsExt` Array of pdfs extensions to embed in viewer (default are *pdf* and *odp*).
+
+`pdfsReaderWidth` Default value _640_. Videos player width in pixels
+
+`pdfsReaderHeight` Default value _480_. Videos player height in pixels
+
 ## The _edit_ section
 
 `enabled` Default value _true_. Enable online edit
