@@ -1,4 +1,4 @@
-**Filemanager has been packaged for Laravel5** (by @bestmomo) and is available at : https://github.com/bestmomo/filemanager
+**Filemanager has been packaged for Laravel5** and is available at : https://github.com/bestmomo/filemanager
 
 You will find all information (in french) at http://laravel.sl-creation.org/interface/
 
