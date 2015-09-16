@@ -45,7 +45,7 @@ The default configuration file is visible from code source repository : https://
 
 `fileRoot`. Default value _false_. The application will determine the path itself. Can be overwritten, to display a specific folder under server root or a folder not located under Server root directory. If used with `serverRoot` set to _true_, do not provide initial slash to `fileRoot` value.
 
-`relPath`. Default value _false_. The application will determine the path itself. Can be overwritten, to display a folder not located under Server root directory.
+`baseUrl`. Default value _false_. The application will determine the path itself. Can be overwritten, to display a folder not located under Server root directory.
 
 `capabilities`. Take an array as value. By default, all capabilities handled by the application are available : _["select", "download", "rename", "move", "delete"]_. You can restrict it by suppressing some of them. 
 
