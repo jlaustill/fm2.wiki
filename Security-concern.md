@@ -21,6 +21,7 @@ Here comes an example of a user defined config file :
 
 <?php
 function auth() {
+  session_start();
   if(isset($_SESSION['authenticated']) && $_SESSION['user_type'] ==  'admin') return true;
   else return false;
 }
