@@ -29,7 +29,9 @@ The default configuration file is visible from code source repository : https://
 
 `showThumbs` Default value _true_. Show image previews in grid/list views?
 
-`"generateThumbnails` Default value _true_. Generate thumbnails using PHP to increase performance on listing directory. Can take value _true_ or _false_. Thumbnails are stored into the invisible folder '_thumbs'. If you want to make it visible, just remove it from `unallowed_files` configuration section.
+`generateThumbnails` Default value _true_. Generate thumbnails using PHP to increase performance on listing directory. Can take value _true_ or _false_. Thumbnails are stored into the invisible folder '_thumbs'. If you want to make it visible, just remove it from `unallowed_files` configuration section.
+
+`cacheThumbnails`. Default value _true_. If set to `false`, it will generate thumbnail without caching them. Decreased performance.
 
 `searchBox` Default value _true_. Display search box on the bottom (left) to let user filter results on special files. Can take value _true_ or _false_.
 
