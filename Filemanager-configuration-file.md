@@ -41,6 +41,10 @@ The default configuration file is visible from code source repository : https://
 
 `chars_only_latin`: Default value _true_. To allow non-latin characters into folders name, just set it to _false_.
 
+`splitterWidth`: Default left column width in pixel. Default to _200_ (should be set as numeric value).
+
+`splitterMinWidth`: Default left column width in pixel. Default to _200_ (should be set as numeric value).
+
 `dateFormat` Default value _"d M Y H:i"_. Format of the date to display, related to connector. For example see date function page for PHP : http://www.php.net/manual/en/function.date.php 
 
 `serverRoot`. By default _true_. By default, the application will search *fileRoot* folder under server root folder. If `fileRoot` is set to _false_, `serverRoot` value is not interpreted by the filemanager -always _true_.
