@@ -1,5 +1,12 @@
 The filemanager accepts some parameters to be passed into the URL :
 
+## Passing a config file
+
+Since v2.3.0, it is now possible to pass a javascript config file stored in /scripts/. 
+Note that the config file can also be generated dynamically. It should just return a json object formatted as [expected](https://github.com/simogeo/Filemanager/blob/master/scripts/filemanager.config.js.default). 
+
+http://fm.linea21.com/index.html?config=user.config.js
+
 ## Changing language
 
 You can specify the language by using `langCode`. See example below : 
