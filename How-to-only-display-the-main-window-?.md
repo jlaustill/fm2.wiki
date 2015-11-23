@@ -1,4 +1,5 @@
-You can set panels size from [config file].
+You can set panels size from [config file](https://github.com/simogeo/Filemanager/blob/master/scripts/filemanager.config.js.default).
+
 To make only the right panel visible, just change `splitterWidth` and `splitterMinWidth` to `0`.
 
 Rendering result will be that one. User will still be able to make visible left panels by dragging the Splitter grip.
