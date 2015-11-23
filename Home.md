@@ -17,6 +17,7 @@
 * [[How to use the Filemanager from a simple textfield ?]]
 * [[How to allow users to have their own folder ?]]
 * [[How to change files and folders order in list?]]
+* [[How to only display the main window ?]]
 * [[Set up upload restriction on file type]]
 * [How to use the Filemanager with tinyMCE 3 or 4 ?](https://github.com/simogeo/Filemanager/wiki/How-to-use-the-Filemanager-with-tinyMCE--3-or-4-%3F)
 * [[I get "language file not found" error. How to fix it?]]
