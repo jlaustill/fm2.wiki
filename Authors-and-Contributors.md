@@ -15,7 +15,8 @@
 
 #Translation
 
-* Catalan : [[https://github.com/dobleD]]
+* Arabic : [[https://github.com/maya88r]]
+* Catalan : [[https://github.com/dobleD]] & [[https://github.com/txusma23]]
 * Chinese : Yang Li
 * Chinese (traditional) : James [[jahu622@gmail.com]] 
 * Czech : hoB [[rihapa01@gmail.com]] and Martin Havelka [[base@arnoost.com]]
