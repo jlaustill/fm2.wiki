@@ -19,7 +19,7 @@
 * [[How to change files and folders order in list]]
 * [[How to only display the main window]]
 * [[Set up upload restriction on file type]]
-* [How to use the Filemanager with tinyMCE 3 or 4 ?](https://github.com/simogeo/Filemanager/wiki/How-to-use-the-Filemanager-with-tinyMCE--3-or-4-%3F)
+* [[How to use the Filemanager with tinyMCE 3 or 4]]
 * [[I get "language file not found" error. How to fix it]]
 * [[Enable log debug in PHP connector]]
 * [[Integrate the Filemanager with Laravel]]
