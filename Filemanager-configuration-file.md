@@ -3,7 +3,7 @@ The Filemanager uses now a JSON file for sharing configuration between the clien
 
 The Filemanager is highly customizable by changing vars values into config files. It is organized in sections.
 
-The default configuration file is visible from code source repository : https://github.com/simogeo/Filemanager/blob/master/scripts/filemanager.config.js.default
+The default configuration file is visible from code source repository : https://github.com/simogeo/Filemanager/blob/master/scripts/filemanager.config.default.json
 
 *For more information on Filemanager setup, see also [[Specify user folder, configuration cases]]*
 
@@ -37,7 +37,7 @@ The default configuration file is visible from code source repository : https://
 
 `listFiles` Default value _true_. Display files in left column (filetree). If set to _false_, will display only folders. Can take value _true_ or _false_.
 
-`fileSorting`: Default value _default_. Can take value "default", "NAME_ASC", "NAME_DESC", "TYPE_ASC", "TYPE_DESC", "MODIFIED_ASC", "MODIFIED_DESC", see [specific page for options](https://github.com/simogeo/Filemanager/wiki/How-to-change-files-and-folders-order-in-list%3F).
+`fileSorting`: Default value _default_. Can take value "default", "NAME_ASC", "NAME_DESC", "TYPE_ASC", "TYPE_DESC", "MODIFIED_ASC", "MODIFIED_DESC", see [specific page for options](https://github.com/simogeo/Filemanager/wiki/How-to-change-files-and-folders-order-in-list).
 
 `quickSelect`: Default value _false_. Select file on main listing - avoid an extra click.
 
@@ -52,6 +52,8 @@ The default configuration file is visible from code source repository : https://
 `serverRoot`. By default _true_. By default, the application will search *fileRoot* folder under server root folder. If `fileRoot` is set to _false_, `serverRoot` value is not interpreted by the filemanager -always _true_.
 
 `fileRoot`. Default value _false_. The application will determine the path itself. Can be overwritten, to display a specific folder under server root or a folder not located under Server root directory. If used with `serverRoot` set to _true_, do not provide initial slash to `fileRoot` value.
+
+`fileConnector`. Default value _/connectors/(options.lang)/filemanager.(options.lang)_. Path to server-side connector script. By default the application will determine it based on `lang` option. For PHP language it would be: _/connectors/php/filemanager.php_. Can be overwritten to your own connector script path. 
 
 `baseUrl`. Default value _false_. The application will determine the path itself. Can be overwritten, to display a folder not located under Server root directory.
 
@@ -69,9 +71,9 @@ The default configuration file is visible from code source repository : https://
 
 `allowNoExtension`: Default value is _false_. If set to _true_, allow users to upload file with no extension.
 
-`uploadPolicy`. Default value _"DISALLOW_ALL"_. takes value "ALLOW_ALL" / "DISALLOW_ALL". If is set to "DISALLOW_ALL", only files with extensions contained in _uploadRestrictions_ array will be allowed. If is set to "ALLOW_ALL", all files will be accepted for upload except for files with extensions contained in _uploadRestrictions_.
+`uploadPolicy`. Default value _"DISALLOW_ALL"_. takes value "ALLOW_ALL" / "DISALLOW_ALL". If is set to "DISALLOW_ALL", only files with extensions contained in _uploadRestrictions_ array will be allowed. If is set to "ALLOW_ALL", all files will be accepted for upload except for files with extensions contained in `uploadRestrictions`.
 
-`uploadRestrictions`. Fix restrictions on upload checking extension files. 
+`uploadRestrictions`. Array of files extensions. Fix restrictions on upload checking extension files. 
 
 
 ## The _upload_ section

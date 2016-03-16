@@ -1,5 +1,5 @@
 By default, the filemanager is set to use English language file.
-Language can be set by user, setting the *culture* var into *filemanager.config.js* file and in your connector configuration file.
+Language can be set by user, setting the *culture* var into *filemanager.config.json* file and in your connector configuration file.
 
 Opening the filemanager from CKeditor will pass the *langCode* variable to the filemanager through URL. *langCode* overwrite all other settings. 
 
