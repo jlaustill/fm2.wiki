@@ -70,9 +70,10 @@ We will use the following mapping for verbs to routes.
 * File node is named "file"  
 * Example: http://api.com:3000/filemanager/file {"path": "/folder/file.ext"}  
 
-#### PUT* {"path": "/folder/file.ext"}  
+#### PUT &path=/folder/file.ext  
 
 * replace the file  
+* Example: http://api.com:3000/filemanager/file?path=/folder/file.ext
 
 ##"/folder"  
 
@@ -81,7 +82,7 @@ We will use the following mapping for verbs to routes.
 * Get the listing/contents for the specified path  
 * Example: http://api.com:3000/filemanager/folder?path=/folder   
 
-#### POST {"path": "/folder/file.ext", name: "new folder name"}  
+#### POST path=/folder/file.ext&name=newfoldername  
 
 * Create a new folder at the provided path  
 * Example: http://api.com:3000/filemanager/folder?path=/&name=newFolderName
