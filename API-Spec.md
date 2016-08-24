@@ -120,6 +120,33 @@ The errors array should only exist when errors exist, making error checking as e
 	"key":"/invoiceLayoutJSON.txt"
 }
 ```   
+The keys are as follows:
+
+	path: The path to the file. Should match what was passed in the request.
+
+	dir: The directory of the file.
+
+	directPath: The path the file can be directly accessed at.  For the nodejs api, this will still be an endpoint, for other api's on local servers, it may be a direct link to the file.
+
+	preview: A link to retrieve a thumbnail of an image or small portion of a text file.  Not currently implemented.
+
+	filename: The name of the file, i.e., the last part of the path.
+
+	fileType: The file extension, "dir" if a directory, or "txt" if missing/unknown.
+
+	isDirectory: true or false.
+	
+	properties: A nested JSON object containing specific properties of the file.
+	
+		dateCreated: The file's creation date, if available.
+		dateModified: The file's modification date, if available.
+		height: If an image, the height in pixels.
+		width: If an image, the width in pixels.
+		size: The file size in bytes.
+	
+	title: What will show up in the filetree.
+	
+	key: A unique key for the filetree, currently using the full path of the file or directory.
 
 The returned object should always be the acted upon item, or the items being retrieved.  In other words, the array of objects for a folder listing, or the renamed object for a rename, and the new object after a move, or the deleted item for a delete.  
 
