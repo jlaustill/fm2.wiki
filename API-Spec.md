@@ -37,9 +37,10 @@ We will use the following mapping for verbs to routes.
 * Move the item to the new path  
 * Example: http://api.com:3000/filemanager/item?path=/folder/file.ext&newPath=/newFolder
 
-#### DELETE* ?path=/path/file.txt || path=/folder  
+#### DELETE ?path=/path/file.txt || path=/folder  
 
 * Delete the item  
+* Example: http://api.com:3000/filemanager/item?path=/folder/file.ext
 
 ##"/item/preview"
 
