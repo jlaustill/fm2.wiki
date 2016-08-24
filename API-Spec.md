@@ -71,7 +71,7 @@ We will use the following mapping for verbs to routes.
 
 ##"/folder"  
 
-####GET* ?path=/folder  
+####GET ?path=/folder  
 
 * Get the listing/contents for the specified path  
 
