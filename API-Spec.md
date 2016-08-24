@@ -94,7 +94,9 @@ The errors array should only exist when errors exist, making error checking as e
 ```JSON
 {
 	"path":"/invoiceLayoutJSON.txt",
+        "dir": "/",
 	"directPath":"/static/invoiceLayoutJSON.txt",
+        "preview": "/item/preview?path=/invoiceLayoutJSON.txt",
 	"filename":"invoiceLayoutJSON.txt",
 	"fileType":"txt",
 	"isDirectory":false,
