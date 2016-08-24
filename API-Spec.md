@@ -58,9 +58,10 @@ We will use the following mapping for verbs to routes.
 
 ##"/item/meta/name"  
 
-#### PUT* ?path=/folder/file.ext || path=/folder  &newName=myNewName.ext  
+#### PUT ?path=/folder/file.ext || path=/folder  &new=myNewName.ext  
 
-* Replace/update the name of the item
+* Replace/update the name of the item  
+* Example: http://api.com:3000/filemanager/item/meta/name?path=/folder/file.ext&new=newfilename.ext
 
 ##"/file"  
 
