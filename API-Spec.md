@@ -22,7 +22,7 @@ We will use the following mapping for verbs to routes.
 
 
 ##"/"  
-#### GET  
+#### GET*  
 * Retrieve the server's rules(allowed filetypes, etc)  
 
 ##"/item"  
@@ -36,7 +36,7 @@ We will use the following mapping for verbs to routes.
 
 * Move the item to the new path  
 
-#### DELETE ?path=/path/file.txt || path=/folder  
+#### DELETE* ?path=/path/file.txt || path=/folder  
 
 * Delete the item  
 
@@ -49,33 +49,33 @@ We will use the following mapping for verbs to routes.
 
 ##"/item/meta"
 
-#### GET ?path=/folder/file.ext || path=/folder  
+#### GET* ?path=/folder/file.ext || path=/folder  
 
 * Get the meta information for that item, be it a file or a folder  
 
 ##"/item/meta/name"  
 
-#### PUT ?path=/folder/file.ext || path=/folder  &newName=myNewName.ext  
+#### PUT* ?path=/folder/file.ext || path=/folder  &newName=myNewName.ext  
 
 * Replace/update the name of the item
 
 ##"/file"  
 
-#### POST {"path": "/folder/file.ext"}  
+#### POST* {"path": "/folder/file.ext"}  
 
 * Save a new file 
 
-#### PUT {"path": "/folder/file.ext"}  
+#### PUT* {"path": "/folder/file.ext"}  
 
 * replace the file  
 
 ##"/folder"  
 
-####GET ?path=/folder  
+####GET* ?path=/folder  
 
 * Get the listing/contents for the specified path  
 
-#### POST {"path": "/folder/file.ext", name: "new folder name"}  
+#### POST* {"path": "/folder/file.ext", name: "new folder name"}  
 
 * Create a new folder at the provided path  
 
