@@ -32,9 +32,10 @@ We will use the following mapping for verbs to routes.
 * Download the specific file or a zip of the folder  
 * Example: http://api.com:3000/filemanager/item?path=/path/file.ext
 
-#### PATCH ?path=/path/file.ext || path=/folder &newPath=/newFolder  
+#### PATCH ?path=/folder/file.ext || path=/folder &newPath=/newFolder  
 
 * Move the item to the new path  
+* Example: http://api.com:3000/filemanager/item?path=/folder/file.ext&newPath=/newFolder
 
 #### DELETE* ?path=/path/file.txt || path=/folder  
 
@@ -51,7 +52,8 @@ We will use the following mapping for verbs to routes.
 
 #### GET ?path=/folder/file.ext || path=/folder  
 
-* Get the meta information for that item, be it a file or a folder  
+* Get the meta information for that item, be it a file or a folder 
+* Example: http://api.com:3000/filemanager/item/meta?path=/folder  
 
 ##"/item/meta/name"  
 
@@ -74,6 +76,7 @@ We will use the following mapping for verbs to routes.
 ####GET ?path=/folder  
 
 * Get the listing/contents for the specified path  
+* Example: http://api.com:3000/filemanager/folder?path=/folder   
 
 #### POST* {"path": "/folder/file.ext", name: "new folder name"}  
 
