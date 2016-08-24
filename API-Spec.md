@@ -7,6 +7,7 @@ The ui will have an api endpoint defined in the fm2.ui.config.json file under co
 ##Endpoints  
 #####"/" Filemanager itself  
 #####"/item" A specific item  
+#####"/item/preview" A specific items preview and/or thumbnail  
 #####"/item/meta" Meta information about a specific item  
 #####"/file" A specific file  
 #####"/folder" A specific folder  
@@ -38,6 +39,13 @@ We will use the following mapping for verbs to routes.
 #### DELETE ?path=/path/file.txt || path=/folder  
 
 * Delete the item  
+
+##"/item/preview"
+
+#### GET ?path=/path/file.ext || path=/folder  
+
+* Download the specific file or folders preview 
+* Example: http://api.com:3000/filemanager/item/preview?path=/path/file.ext
 
 ##"/item/meta"
 
