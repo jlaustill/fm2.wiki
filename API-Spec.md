@@ -4,33 +4,55 @@ FM2 will base it's api on the JSON API 1.0 spec located at [JSON API](http://jso
 
 The ui will have an api endpoint defined in the fm2.ui.config.json file under config.options.apiEndpoint, it is currently named config.options.fileConnector.  This endpoint will point to an api with the following format.
 
-##Endpoints
-###"/"
-GET ?path=/path  
-* Get the listing for the specified path  
+##Endpoints  
+###"/" Filemanager itself  
+###"/item" A specific item  
+###"/item/meta" Meta information about a specific item  
+###"/file" A specific file  
+###"/folder" A specific folder  
 
-POST {"path": "/folder/file.ext"}  
-* Save a new file  
+##"/"  
+### GET  
+* Retrieve the server's rules(allowed filetypes, etc)  
 
-PUT {"path": "/folder/file.ext"}  
-* replace the file  
+##"/item"  
 
-DELETE ?path=/path/file.txt || path=/folder  
-* Delete the item  
+### GET ?path=/path/file.ext || path=/folder  
 
-###"/item"
-GET ?path=/path/file.txt || path=/folder  
-* Get the details for the item  
+* Download the specific file or a zip of the folder  
 
-PUT ?path=/path/file.txt || path=/folder &newPath=/newFolder  
+### PUT ?path=/path/file.ext || path=/folder &newPath=/newFolder  
+
 * Move the item to the new path  
 
-###"/download"
-GET ?path=/path/file.txt || path=/folder  
-* Download the item at the path, either a file, or a zipped directory  
+### DELETE ?path=/path/file.txt || path=/folder  
 
-###"/folder"
-POST {"path": "/folder/file.ext", name: "new folder name"}  
+* Delete the item  
+
+##"/item/meta"
+
+### GET ?path=/folder/file.ext || path=/folder  
+
+* Get the meta information for that item, be it a file or a folder  
+
+##"/file"  
+
+### POST {"path": "/folder/file.ext"}  
+
+* Save a new file 
+
+### PUT {"path": "/folder/file.ext"}  
+
+* replace the file  
+
+##"/folder"  
+
+###GET ?path=/folder  
+
+* Get the listing for the specified path  
+
+### POST {"path": "/folder/file.ext", name: "new folder name"}  
+
 * Create a new folder at the provided path  
 
 ## Reponses
