@@ -79,9 +79,10 @@ We will use the following mapping for verbs to routes.
 * Get the listing/contents for the specified path  
 * Example: http://api.com:3000/filemanager/folder?path=/folder   
 
-#### POST* {"path": "/folder/file.ext", name: "new folder name"}  
+#### POST {"path": "/folder/file.ext", name: "new folder name"}  
 
 * Create a new folder at the provided path  
+* Example: http://api.com:3000/filemanager/folder?path=/&name=newFolderName
 
 ## Reponses
 Responses will be formatted in the following format.
