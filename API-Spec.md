@@ -49,7 +49,7 @@ We will use the following mapping for verbs to routes.
 
 ##"/item/meta"
 
-#### GET* ?path=/folder/file.ext || path=/folder  
+#### GET ?path=/folder/file.ext || path=/folder  
 
 * Get the meta information for that item, be it a file or a folder  
 
