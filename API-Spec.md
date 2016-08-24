@@ -5,53 +5,68 @@ FM2 will base it's api on the JSON API 1.0 spec located at [JSON API](http://jso
 The ui will have an api endpoint defined in the fm2.ui.config.json file under config.options.apiEndpoint, it is currently named config.options.fileConnector.  This endpoint will point to an api with the following format.
 
 ##Endpoints  
-###"/" Filemanager itself  
-###"/item" A specific item  
-###"/item/meta" Meta information about a specific item  
-###"/file" A specific file  
-###"/folder" A specific folder  
+#####"/" Filemanager itself  
+#####"/item" A specific item  
+#####"/item/meta" Meta information about a specific item  
+#####"/file" A specific file  
+#####"/folder" A specific folder  
+
+##Verb Mapping  
+We will use the following mapping for verbs to routes.
+* GET get the object  
+* POST save a new object  
+* PUT replace an object  
+* PATCH move an object  
+* DELETE delete an object  
+
 
 ##"/"  
-### GET  
+#### GET  
 * Retrieve the server's rules(allowed filetypes, etc)  
 
 ##"/item"  
 
-### GET ?path=/path/file.ext || path=/folder  
+#### GET ?path=/path/file.ext || path=/folder  
 
 * Download the specific file or a zip of the folder  
 
-### PUT ?path=/path/file.ext || path=/folder &newPath=/newFolder  
+#### PATCH ?path=/path/file.ext || path=/folder &newPath=/newFolder  
 
 * Move the item to the new path  
 
-### DELETE ?path=/path/file.txt || path=/folder  
+#### DELETE ?path=/path/file.txt || path=/folder  
 
 * Delete the item  
 
 ##"/item/meta"
 
-### GET ?path=/folder/file.ext || path=/folder  
+#### GET ?path=/folder/file.ext || path=/folder  
 
 * Get the meta information for that item, be it a file or a folder  
 
+##"/item/meta/name"  
+
+#### PUT ?path=/folder/file.ext || path=/folder  &newName=myNewName.ext  
+
+* Replace/update the name of the item
+
 ##"/file"  
 
-### POST {"path": "/folder/file.ext"}  
+#### POST {"path": "/folder/file.ext"}  
 
 * Save a new file 
 
-### PUT {"path": "/folder/file.ext"}  
+#### PUT {"path": "/folder/file.ext"}  
 
 * replace the file  
 
 ##"/folder"  
 
-###GET ?path=/folder  
+####GET ?path=/folder  
 
-* Get the listing for the specified path  
+* Get the listing/contents for the specified path  
 
-### POST {"path": "/folder/file.ext", name: "new folder name"}  
+#### POST {"path": "/folder/file.ext", name: "new folder name"}  
 
 * Create a new folder at the provided path  
 
@@ -85,4 +100,6 @@ The errors array should only exist when errors exist, making error checking as e
 	"title":"invoiceLayoutJSON.txt",
 	"key":"/invoiceLayoutJSON.txt"
 }
-```
+```   
+
+The returned object should always be the acted upon item, or the items being retrieved.  In other words, the array of objects for a folder listing, or the renamed object for a rename, and the new object after a move, or the deleted item for a delete.  
