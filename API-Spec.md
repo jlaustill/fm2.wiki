@@ -92,7 +92,6 @@ The errors array should only exist when errors exist, making error checking as e
 	"properties":{
 		"dateCreated":"2016-08-15T16:18:28.890Z",
 		"dateModified":"2016-08-15T16:18:28.891Z",
-		"filemtime":"2016-08-15T16:18:28.891Z",
 		"height":0,
                 "width":0,
                 "size":1963
