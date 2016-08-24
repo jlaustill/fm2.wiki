@@ -64,9 +64,11 @@ We will use the following mapping for verbs to routes.
 
 ##"/file"  
 
-#### POST* {"path": "/folder/file.ext"}  
+#### POST {"path": "/folder/file.ext"}  
 
 * Save a new file 
+* File node is named "file"  
+* Example: http://api.com:3000/filemanager/file {"path": "/folder/file.ext"}  
 
 #### PUT* {"path": "/folder/file.ext"}  
 
