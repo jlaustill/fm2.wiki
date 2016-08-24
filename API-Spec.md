@@ -29,6 +29,7 @@ We will use the following mapping for verbs to routes.
 #### GET ?path=/path/file.ext || path=/folder  
 
 * Download the specific file or a zip of the folder  
+* Example: http://api.com:3000/filemanager/item?path=/path/file.ext
 
 #### PATCH ?path=/path/file.ext || path=/folder &newPath=/newFolder  
 
@@ -102,3 +103,19 @@ The errors array should only exist when errors exist, making error checking as e
 ```   
 
 The returned object should always be the acted upon item, or the items being retrieved.  In other words, the array of objects for a folder listing, or the renamed object for a rename, and the new object after a move, or the deleted item for a delete.  
+
+## Errors  
+An example error document should look like this  
+```json
+{
+  "errors": [
+    {
+      "title": "Path not provided",
+      "code": 404,
+      "detail": "You must provide a path parameter, IE ?path=/folder/file.ext",
+      "status": "error",
+      "source": "parsePath"
+    }
+  ]
+}
+```   
