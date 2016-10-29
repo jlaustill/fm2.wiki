@@ -1,8 +1,8 @@
-By default, the filemanager is set to use English language file.
-Language can be set by user, setting the *culture* var into *filemanager.config.json* file and in your connector configuration file.
+By default, fm2 is set to use the English language.  The language can be set by user, setting the *options.culture* option in the *fm2.ui.config.json* file.
 
-Opening the filemanager from CKeditor will pass the *langCode* variable to the filemanager through URL. *langCode* overwrite all other settings. 
+## Not yet implemented in fm2
+Opening fm2 from CKeditor will pass the *langCode* variable to the fm2 through URL. *langCode* will overwrite all other settings. 
 
-So, if you get the **Language string error on LANGUAGE_FILE_NOT_FOUND** error message, be sure the *langCode* variable value corresponds to any of them contained in [[https://github.com/simogeo/Filemanager/tree/master/scripts/languages/]]
+The *options.culture* value corresponds to any of them contained in [[https://github.com/jlaustill/fm2/tree/master/app/lang]]
 
 
