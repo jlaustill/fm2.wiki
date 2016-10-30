@@ -2,33 +2,33 @@
 
 ## Configuration
 
-* [[Filemanager configuration file]]
-* [[Specify user folder, configuration cases]]
-* [[Passing parameters to the FM]]
-* [[Security concern]]
+* [[Filemanager configuration file]] !
+* [[Specify user folder, configuration cases]] !
+* [[Passing parameters to the FM]] !
+* [[Security concern]] !
 
 ## HowTo
 
-* [[Create your own theme]]
-* [[How to open a given folder different from root folder when opening the filemanager]]
-* [[How to open (exclusively) a given subfolder]]
-* [[How to use the Filemanager with colorbox]]
-* [[How to open the Filemanager from CKEditor in a modal window]]
-* [[How to use the Filemanager from a simple textfield]]
-* [[How to allow users to have their own folder]]
-* [[How to change files and folders order in list]]
-* [[How to only display the main window]]
-* [[Set up upload restriction on file type]]
-* [[How to use the Filemanager with tinyMCE 3 or 4]]
-* [[I get 'language file not found' error. How to fix it]]
-* [[Enable log debug in PHP connector]]
-* [[Integrate the Filemanager with Laravel]]
+* [[Create your own theme]] !
+* [[How to open a given folder different from root folder when opening the filemanager]] !
+* [[How to open (exclusively) a given subfolder]] !
+* [[How to use the Filemanager with colorbox]] !
+* [[How to open the Filemanager from CKEditor in a modal window]] !
+* [[How to use the Filemanager from a simple textfield]] !
+* [[How to allow users to have their own folder]] !
+* [[How to change files and folders order in list]] !
+* [[How to only display the main window]] !
+* [[Set up upload restriction on file type]] !
+* [[How to use the Filemanager with tinyMCE 3 or 4]] !
+* [[I get 'language file not found' error. How to fix it]] !
+* [[Enable log debug in PHP connector]] !
+* [[Integrate the Filemanager with Laravel]] !
 
-## [[FAQ and common issues]]
+## [[FAQ and common issues]] !
 
 ## About
-* [[Authors and Contributors]]
+* [[Authors and Contributors]] !
 
-## They use the Filemanager
+## They use the fm2!
 
-* [See references and add your project/name here !](https://github.com/jlaustill/fm2/wiki/They-use-Filemanager) 
+* [See references and add your project/name here !](https://github.com/jlaustill/fm2/wiki/They-use-fm2) 
