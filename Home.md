@@ -1,4 +1,4 @@
-# Welcome to the Filemanager wiki!
+# Welcome to the fm2 wiki!
 
 ## Configuration
 
@@ -31,4 +31,4 @@
 
 ## They use the Filemanager
 
-* [See references and add your project/name here !](https://github.com/simogeo/Filemanager/wiki/They-use-Filemanager) 
+* [See references and add your project/name here !](https://github.com/jlaustill/fm2/wiki/They-use-Filemanager) 
