@@ -31,4 +31,4 @@
 
 ## They use the fm2!
 
-* [See references and add your project/name here !](https://github.com/jlaustill/fm2/wiki/They-use-fm2) 
+* [See references and add your project/name here :)](https://github.com/jlaustill/fm2/wiki/They-use-fm2) 
