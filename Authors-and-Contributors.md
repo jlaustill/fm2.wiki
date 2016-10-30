@@ -11,7 +11,7 @@
 * [Zapik](https://github.com/zapik) (move method first implementation - PHP connector)
 * [Hammond13](https://github.com/hammond13) (MVC connector maintainer)
 * [Zsombor Franczia](https://github.com/frzsombor) Great thoughts & improvements
-* [Joshua Austill](jlaustill.github.com)fm2 maintainer, Node.js api maintainer
+* [Joshua Austill](jlaustill.github.com) fm2 maintainer, Node.js api maintainer
 
 
 #Translation
