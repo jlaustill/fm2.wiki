@@ -27,7 +27,7 @@
 ## [[FAQ and common issues]] !
 
 ## About
-* [[Authors and Contributors]] !
+* [[Authors and Contributors]]
 
 ## They use the fm2!
 
